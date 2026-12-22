@@ -1,0 +1,12 @@
+# 27 4+ Bedroom Homes for Rent in ZIP 93401 (San Luis Obispo area)
+
+> 4+ Bedroom Homes for Rent in ZIP 93401 (San Luis Obispo area): 27 listings, from $2,740. Median $5,500/mo. Prices in USD per month. Figures from active…
+
+## Data summary
+
+1. How many 4+ bedroom homes for rent in ZIP 93401 (San Luis Obispo area) are there? 27 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 4+ bedroom homes for rent in ZIP 93401 (San Luis Obispo area)? There are 27 4+ bedroom homes for rent in ZIP 93401 (San Luis Obispo area) today. The median rent is $5,500 per month; 8 in 10 are between $4,020 and $11,000. Per sq ft: $3.59.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/san-luis-obispo-ca/93401/4-bedrooms](https://www.aptologia.com/us/rent/san-luis-obispo-ca/93401/4-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
