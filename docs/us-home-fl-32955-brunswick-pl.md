@@ -1,0 +1,11 @@
+# Brunswick Pl, Rockledge, FL 32955: Homes & Values
+
+> 6 homes on Brunswick Pl, Rockledge, FL 32955. Median assessed value: $264,980. Built between 1964 and 1964.
+
+## Key findings
+
+1. 6 homes on Brunswick Pl, Rockledge, FL 32955. Median assessed value: $264,980. Built between 1964 and 1964.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/32955/brunswick-pl](https://www.aptologia.com/us/home/fl/32955/brunswick-pl)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
